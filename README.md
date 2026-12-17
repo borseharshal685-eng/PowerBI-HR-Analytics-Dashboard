@@ -31,9 +31,7 @@ An interactive HR Analytics Dashboard developed using Microsoft Power BI to anal
 - Gender-wise Workforce Analysis
 - Job Role Analysis
 - Interactive Filters and Slicers
-## 🖼️ Dashboard Preview
-
-![HR Analytics Dashboard](./HR_Dashboard_Screenshot.png)
+![HR Analytics Dashboard](./HR_Dashboard_Screenshot.png.png)
 
 ## 📁 Project Files
 - Power BI Dashboard (.pbix)
